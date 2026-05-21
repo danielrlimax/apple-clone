@@ -1,0 +1,88 @@
+@import '../../variables.css';
+
+.footer{
+    background-color: var(--bg-footer);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.footer-text{
+    width: 65%;
+    font-size: 12px;
+    line-height: 16px;
+    font-weight: 400;
+    color: var(--footer-text-color);
+    padding: 13px 0;
+    border-bottom: 1px solid #51515141;
+}
+
+.footer-text p:nth-child(2){
+    padding: 9px 0;
+}
+
+.footer-columns{
+    display: flex;
+    width: 65%;
+    justify-content: space-between;
+    padding: 13px 0;
+    gap: 9px;  
+}
+
+.copy{
+    display: flex;
+    justify-content: space-between;
+    width: 65%;
+    font-size: 12px;
+    line-height: 16px;
+    font-weight: 400;
+    color: var(--footer-text-color);
+    padding: 13px 0;
+}
+
+.terms{
+    margin-top: 5px;
+}
+
+.terms a{
+    border-right: 1px solid var(--footer-text-color);
+    text-decoration: none;
+    color: var(--footer-text-color);
+    padding: 0 8px;
+}
+
+.terms a:first-child{
+    padding-left: 0;
+}
+
+.terms a:last-child{
+    border: none;
+}
+
+.terms a:hover{
+    text-decoration: underline;
+}
+
+.copy div:first-child{
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.copy div:last-child a{
+    text-decoration: none;
+    color: var(--footer-text-color);
+}
+
+.copy div:last-child a:hover{
+    text-decoration: underline;
+}
+
+.footer-text:first-child a{
+    color: rgba(0, 0, 0, 0.72);
+}
+
+.footer-text a{
+    color: rgb(0, 102, 204);
+}

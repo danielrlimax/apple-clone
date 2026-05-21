@@ -1,0 +1,29 @@
+.macbook h2, .macbook p{
+    color: black;
+}
+
+.macbook{
+    margin-top: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-image: url(../../assets/imgs/macbook-air.jpg);
+    background-size: cover;
+    background-position: top center;
+    background-repeat: no-repeat;
+    height: 700px;
+}
+
+.macbook-text{
+    margin-top: 75px;
+}
+
+.macbook h2{
+    font-size: 50px;
+    text-align: center;
+}
+
+.macbook p{
+    font-size: 30px;
+    margin-bottom: 20px;
+}

@@ -1,0 +1,32 @@
+@import '../../variables.css';
+
+.header{
+    background-color: var(--primary-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 12px;
+    font-size: 12px;
+    line-height: 12px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+}
+
+.header-list{
+    display: flex;
+    list-style: none;
+    gap: 41px;
+    color: var(--header-text-color);
+    align-items: center;
+}
+
+.header-list a{
+    color: var(--header-text-color);
+    text-decoration: none;
+}
+
+.icons{
+    font-size: 18px;
+}

@@ -1,0 +1,32 @@
+@import '../../../variables.css';
+
+.title{
+    font-size: 12px;
+    line-height: 16px;
+    font-weight: 600;
+    padding: 10px 0;
+}
+
+.list-footer{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    padding-bottom: 5px;
+    gap: 10px;
+}
+
+.item-list{
+    font-size: 12px;
+    line-height: 16px;
+}
+
+.item-list a{
+    text-decoration: none;
+    transition: text-decoration .3s ease-in-out;
+    color: var(--footer-text-color);
+}
+
+.item-list a:hover{
+    text-decoration: underline;
+}

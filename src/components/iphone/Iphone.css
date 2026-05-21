@@ -1,0 +1,34 @@
+.iphone h2, .iphone p{
+    color: black;
+}
+
+.iphone{
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-image: url(../../assets/imgs/iphone-family.jpg);
+    background-size: cover;
+    background-position: top center;
+    background-repeat: no-repeat;
+    height: 700px;
+}
+
+.iphone-text{
+    margin-top: 75px;
+}
+
+.iphone h2{
+    font-size: 50px;
+    text-align: center;
+}
+
+.iphone p{
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.buttons {
+    display: flex;
+    gap: 12px;
+}

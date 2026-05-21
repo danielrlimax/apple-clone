@@ -1,0 +1,20 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    font-family: "SF Pro Text",
+               "Myriad Set Pro",
+               "SF Pro Icons",
+               "Apple Legacy Chevron",
+               "Helvetica Neue",
+               Helvetica,
+               Arial,
+               sans-serif;
+    
+
+}
+
+body{
+    background-color: #fff;
+}
